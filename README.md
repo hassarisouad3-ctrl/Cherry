@@ -31,13 +31,11 @@ Ce projet a été réalisé dans le cadre de la formation **Développement Digit
 
 ## 4. Captures d'écran
 
-### Page d'inscription et de connexion
-
-![Page d'inscription](docs/screenshots/inscription.png)
+### Page d'inscription
+![Page d'inscription](./src/docs/screenshots/inscription.png)
 
 ### Page d'accueil
-
-![Page d'accueil](docs/screenshots/accueil.png)
+![Page d'accueil](./src/docs/screenshots/accueil.png)
 
 ## 5. Installation et lancement
 
