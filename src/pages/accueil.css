@@ -1,0 +1,432 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #FCE7EF;
+  color: #34242B;
+}
+
+.cherry-page {
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: white;
+  min-height: 85px;
+  padding: 6px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 15px rgba(80, 20, 40, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* CHERRY LOGO */
+
+.navbar-logo {
+  width: 75px;
+  height: 75px;
+  border: 2px solid #C52B55;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #FFF5F8;
+  box-shadow: 0 3px 12px rgba(197, 43, 85, 0.12);
+}
+
+.logo-fruit {
+  font-size: 27px;
+  line-height: 1.2;
+}
+
+.logo-name {
+  color: #C52B55;
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+  font-size: 22px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+/* WELCOME USER */
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.welcome-user {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  gap: 5px;
+}
+
+.welcome-label {
+  color: #806B74;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  font-style: italic;
+}
+
+.welcome-name {
+  color: #C52B55;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.navbar-user button {
+  background: #C52B55;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 11px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar-user button:hover {
+  background: #9F2044;
+  transform: translateY(-2px);
+}
+
+/* MAIN */
+
+.main-content {
+  width: 100%;
+  max-width: 720px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+
+.welcome-section {
+  margin-bottom: 25px;
+}
+
+.welcome-section h1 {
+  color: #C52B55;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.welcome-section p {
+  color: #806B74;
+  font-size: 14px;
+}
+
+/* CREATE POST */
+
+.create-post {
+  background: white;
+  padding: 23px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(80, 20, 40, 0.06);
+  margin-bottom: 30px;
+}
+
+.create-post h2,
+.posts-section h2 {
+  font-size: 19px;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.create-post textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid #E8CBD5;
+  border-radius: 10px;
+  padding: 14px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.create-post textarea:focus,
+.comment-form input:focus {
+  border-color: #C52B55;
+}
+
+.post-form-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.create-post input[type="file"] {
+  display: none;
+}
+
+.image-label {
+  color: #C52B55;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.post-form-bottom button {
+  background: #C52B55;
+  color: white;
+  border: none;
+  padding: 11px 19px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.post-form-bottom button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.selected-image {
+  color: #806B74;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.post-message {
+  color: #C52B55;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+/* POSTS */
+
+.posts-section {
+  margin-bottom: 40px;
+}
+
+.post-card {
+  background: white;
+  border-radius: 15px;
+  padding: 22px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 15px rgba(80, 20, 40, 0.06);
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.user-avatar {
+  width: 43px;
+  height: 43px;
+  background: #FCE7EF;
+  color: #C52B55;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 19px;
+}
+
+.post-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.post-user-info strong {
+  font-size: 14px;
+}
+
+.post-user-info small {
+  color: #806B74;
+  font-size: 11px;
+}
+
+.post-text {
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  margin-bottom: 17px;
+}
+
+.post-image {
+  display: block;
+  width: 100%;
+  max-height: 430px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #FCE7EF;
+  margin-bottom: 15px;
+}
+
+/* ACTIONS */
+
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 14px 0;
+  border-top: 1px solid #F2E3E9;
+  border-bottom: 1px solid #F2E3E9;
+  color: #806B74;
+  font-size: 13px;
+}
+
+.post-actions button {
+  border: none;
+  background: transparent;
+  color: #806B74;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.post-actions button.liked {
+  color: #C52B55;
+  font-weight: bold;
+}
+
+/* COMMENTS */
+
+.comments-section {
+  padding-top: 15px;
+}
+
+.comment-item {
+  background: #FFF5F8;
+  border-radius: 9px;
+  padding: 10px 13px;
+  margin-bottom: 9px;
+}
+
+.comment-item strong {
+  color: #C52B55;
+  font-size: 12px;
+}
+
+.comment-item p {
+  font-size: 13px;
+  margin: 5px 0 0;
+}
+
+.comment-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.comment-form input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #E8CBD5;
+  border-radius: 20px;
+  padding: 11px 14px;
+  outline: none;
+}
+
+.comment-form button {
+  border: none;
+  background: #C52B55;
+  color: white;
+  padding: 0 17px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* EMPTY POSTS */
+
+.empty-posts {
+  background: white;
+  text-align: center;
+  padding: 35px 15px;
+  border-radius: 15px;
+  color: #806B74;
+}
+
+.empty-posts span {
+  font-size: 35px;
+}
+
+.empty-posts p {
+  font-size: 14px;
+}
+
+/* FOOTER */
+
+.cherry-footer {
+  text-align: center;
+  padding: 22px;
+  color: #806B74;
+  font-size: 13px;
+}
+
+/* LOADING */
+
+.loading-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #FCE7EF;
+  color: #C52B55;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+  .navbar {
+    padding: 10px 15px;
+    min-height: 90px;
+  }
+
+  .navbar-logo {
+    width: 75px;
+    height: 75px;
+  }
+
+  .logo-fruit {
+    font-size: 25px;
+  }
+
+  .logo-name {
+    font-size: 21px;
+  }
+
+  .navbar-user {
+    gap: 10px;
+  }
+
+  .welcome-name {
+    font-size: 13px;
+  }
+
+  .welcome-label {
+    font-size: 10px;
+  }
+
+  .navbar-user button {
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+
+  .welcome-section h1 {
+    font-size: 22px;
+  }
+
+  .create-post,
+  .post-card {
+    padding: 17px;
+  }
+}
